@@ -1,0 +1,148 @@
+# ===========================
+# Java / Maven
+# ===========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven wrapper (keep these if you want others to use ./mvnw)
+# .mvn/
+# mvnw
+# mvnw.cmd
+
+# ===========================
+# Gradle (in case you switch)
+# ===========================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===========================
+# Spring Boot
+# ===========================
+*.original
+spring-shell.log
+
+# ===========================
+# Node / npm / Vite (frontend)
+# ===========================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Optional package manager files (uncomment if you don't want lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ===========================
+# IDEs and editors
+# ===========================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ===========================
+# OS files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+log/
+
+# ===========================
+# H2 database files
+# (in case you run the app outside Docker)
+# ===========================
+*.mv.db
+*.trace.db
+*.lock.db
+/data/
+
+# ===========================
+# Environment / secrets
+# ===========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# ===========================
+# Docker
+# ===========================
+# Don't commit override files (they're for local-only customization)
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# ===========================
+# Test / coverage reports
+# ===========================
+coverage/
+.nyc_output/
+*.coverage
+htmlcov/
+.pytest_cache/
+surefire-reports/
+failsafe-reports/
+
+# ===========================
+# Misc
+# ===========================
+*.tgz
+*.tar.gz
+*.zip
+.cache/
+.temp/
+tmp/
